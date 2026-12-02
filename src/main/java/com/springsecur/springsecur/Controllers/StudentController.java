@@ -30,7 +30,7 @@ public class StudentController {
         return (CsrfToken) request.getAttribute("_csrf");
     }
     @PostMapping("/students")
-    public Student getStudent(@RequestBody Student student){
+    public Student addStudent(@RequestBody Student student){
         students.add(student);
         return student;
     }
